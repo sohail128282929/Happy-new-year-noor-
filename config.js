@@ -4,10 +4,10 @@
    ========================================================================== */
 
 window.WISH_DATA = {
-  brand: 'SaklinCodes Gifts',
-  music: 'assets/until%20I%20found%20you.mp3',
-  defaultTo: 'Hayati 🥀🤍',
-  defaultFrom: 'Saklin',
+  brand: 'For u noor cutie ❤️',
+  music: 'music: 'assets/Tera%20Mera%20Hai%20Pyar%20Amar.mp3',
+  defaultTo: 'Laibah noor 💗',
+  defaultFrom: 'Sohail(khan ji)',
 
   cover: {
     photo: 'assets/cover.jpg',
