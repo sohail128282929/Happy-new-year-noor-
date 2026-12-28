@@ -19,38 +19,38 @@ window.WISH_DATA = {
 
   memories: [
     {
-      date: 'Feb 2026',
-      tag: 'Sweet',
-      title: 'The Coffee That Lasted Hours',
-      note: 'Our coffee went completely cold because laughing with you felt way better than drinking it.',
+      date: '',
+      tag: 'Fav one',
+      title: 'My favourite one',
+      note: 'Among all your pictures, this one will always have a special place in my heart.',
       photo: 'assets/memory-coffee.jpg'
     },
     {
-      date: 'Apr 2026',
-      tag: 'Golden Hour',
-      title: 'Sunset by the Lake',
-      note: 'Half our pictures were blurry, wind was everywhere — still one of my favorite evenings ever.',
+      date: '',
+      tag: 'flirting',
+      title: 'little flirting',
+      note: 'Those days when flirting came so naturally, we did not even need a reason.',
       photo: 'assets/memory-sunset.jpg'
     },
     {
-      date: 'Late Night',
-      tag: 'Funny',
-      title: 'Caught Red-Handed: Fry Thief',
-      note: '“I’m literally not hungry” — 3 minutes later, stealing the crispiest fry right off the plate.',
+      date: '',
+      tag: 'flirting',
+      title: 'my flirting chronicles',
+      note: '“There is something about flirting with you that never gets old.',
       photo: 'assets/silly-food.jpg'
     },
     {
-      date: 'Oct 2026',
-      tag: 'Cozy',
-      title: 'Under a Thousand Stars',
-      note: 'Warm fairy lights, soft night breeze, and realizing how peaceful home can feel in one person.',
+      date: '',
+      tag: 'Us',
+      title: 'CP Moment',
+      note: 'Our little CP moment, captured in a frame. Something I will always find cute..',
       photo: 'assets/memory-stars.jpg'
     },
     {
-      date: 'Dec 2026',
-      tag: 'New Year',
-      title: 'Closing 2026 With You',
-      note: 'My favorite part of this whole year wasn’t a place — it was every tiny moment spent with you.',
+      date: '',
+      tag: 'our love',
+      title: 'CP moment',
+      note: 'somewhere between mohabbat and sukoon I found us.',
       photo: 'assets/memory-celebration.jpg'
     }
   ],
