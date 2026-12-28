@@ -4,9 +4,9 @@
    ========================================================================== */
 
 window.WISH_DATA = {
-  brand: 'For u noor cutie ❤️',
+  brand: 'Sohail ✨',
   music: 'assets/Tera%20Mera%20Hai%20Pyar%20Amar.mp3',
-  defaultTo: 'Laibahhhh 💗',
+  defaultTo: ' 💗 سکونِ قلب ',
   defaultFrom: 'Sohail',
 
   cover: {
@@ -14,7 +14,7 @@ window.WISH_DATA = {
     caption: 'My favorite smile of 2026',
     headline: 'Happy New Year 2027,',
     subtext:
-      'A tiny pastel corner filled with our cutest photos, funniest chats, and one heartfelt wish just for you.'
+      'A tiny pastel corner filled with your cutest photos, our sweetest chats, and one heartfelt wish just for my Noor 💕.'
   },
 
   memories: [
@@ -57,38 +57,37 @@ window.WISH_DATA = {
 
   chats: [
     {
-      label: 'The “Not Hungry” Classic',
+      label: 'Teasing 👉👈',
       status: 'online',
       messages: [
-        { type: 'in', text: 'Order whatever you want, I’m literally not hungry at all 🙃', time: '9:14 PM' },
-        { type: 'out', text: 'Sure? Should I get extra fries?', time: '9:14 PM' },
-        { type: 'in', text: 'NO. I won’t even touch them.', time: '9:15 PM' },
-        { type: 'system', text: '14 minutes later...' },
-        { type: 'out', text: 'Wait where did half my fries go?? 😭', time: '9:29 PM' },
-        { type: 'in', text: 'Quality testing. You’re welcome 😌', time: '9:29 PM', react: '😭' }
+        { type: 'in', text: 'Oh wow mujhe bhuk lgti toh mai khud bnati ☺️☺️', time: '11:52 AM' },
+        { type: 'out', text: '🙂 meko chai aur Maggie banane ke alawa kuchh aata hi ni', time: '11:52 AM' },
+        { type: 'in', text: 'Sikhiye kab tk aise chlega huhh', time: '11:53 AM' },
+        { type: 'out', text: 'Begum banake khilayengi meri 🥰', time: '11:54 AM',react: '🫠' },
+        { type: 'in', text: 'Accha ji aisa h kya 👉🏻👈🏻', time: '11:54 AM', react: '🙃' }
       ]
     },
     {
-      label: 'The “5-Minute Call” Scam',
-      status: 'last seen 3:54 AM',
+      label: 'Our cute “Nok-Jhok” fight',
+      status: 'last seen 7:30 PM',
       messages: [
-        { type: 'out', text: 'Quick 5-min call then we sleep? Promise', time: '11:58 PM' },
-        { type: 'in', text: 'Okay literally 5 mins max, I’m sleepy', time: '11:58 PM' },
-        { type: 'call', title: 'Voice call', meta: '3 hr 42 min · 3:40 AM' },
-        { type: 'out', text: 'Best 5 minutes of my life tbh', time: '3:41 AM' },
-        { type: 'in', text: 'DELETE THIS CONVERSATION 😂', time: '3:41 AM', react: '😂' }
+        { type: 'out', text: 'Tmhe hi mzk Krna ka haq h kya 😒', time: '11:43 AM' },
+        { type: 'in', text: 'Nhi aap bhi kr skte pr mai jab mai krti toh muh fula lete 😒', time: '11:44 AM' },
+        { type: 'in', text: 'Jaise mera Haqq wese hi aapka haqq 😚',time:'11:44 AM' },
+        { type: 'out', text: 'Ab muh nhi fulaunga mzk pe aur mzk krunga 🥰', time: '11:45 AM' },
+        { type: 'in', text: 'Meri hekdi pehle hi nikal chuke hai aap or na nikale 🥰', time: '11:46 AM', react: '🤙' }
       ]
     },
     {
-      label: 'The “Shortcut” Incident',
+      label: '"Adorable fights 🤌💕"',
       status: 'typing...',
       messages: [
-        { type: 'in', text: 'Trust me I definitely know a faster shortcut', time: '6:12 PM' },
-        { type: 'out', text: 'Last time we ended up near the highway...', time: '6:12 PM' },
-        { type: 'in', text: 'That was character development', time: '6:13 PM' },
-        { type: 'system', text: '40 minutes later...' },
-        { type: 'out', text: 'Why are we seeing cows now? 😭', time: '6:53 PM' },
-        { type: 'in', text: 'Scenic route unlocked ✨', time: '6:54 PM', react: '❤️' }
+        { type: 'in', text: 'Mai ladti hi kaha hu aapse ywrr 😒', time: '12:07 PM' },
+        { type: 'out', text: 'Aww yaar ap toh bade Sharif ho yaar', time: '12:07 PM' },
+        { type: 'in', text: 'Aapse Kam yrr 💅🏻🥰', time: '12:08 PM' },
+        { type: 'out', text: 'Nhi yawrrrr', time: '12:09 PM' },
+        { type: 'out', text: 'Apke taane ufff 🥰', time: '12:09 PM' },
+        { type: 'in', text: 'Taana nhi thaa 😭', time: '12:10 PM', react: '😒' }
       ]
     }
   ],
