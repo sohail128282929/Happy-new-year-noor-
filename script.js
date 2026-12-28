@@ -59,7 +59,7 @@
   setText('from-name', fromName);
   setText('env-to', toName);
   setText('env-from', fromName);
-  setText('letter-hi', 'My dearest \u200Fسکونِ قلب 🤍,');
+  setText('letter-hi', `My dearest ${toName },`);
   setText('letter-sign', `${fromName} ♥`);
   setText('finale-to', toName);
   setText('brand-name', D.brand || 'SaklinCodes Gifts');
