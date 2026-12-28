@@ -507,8 +507,8 @@
     };
     media.appendChild(img);
 
-    if (idx === 2) media.appendChild(el('span', 'mem-sticker sticker-haha', 'Haha!'));
-    else if (idx === 4) media.appendChild(el('span', 'mem-sticker sticker-ny', '2027 ✦'));
+    if (idx === 2) media.appendChild(el('span', 'mem-sticker sticker-haha', 'moment!'));
+    else if (idx === 4) media.appendChild(el('span', 'mem-sticker sticker-ny', 'Adorable ✦'));
 
     const body = el('div', 'mem-info');
     const top = el('div', 'mem-top');
