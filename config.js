@@ -6,7 +6,7 @@
 window.WISH_DATA = {
   brand: 'Sohail ✨',
   music: 'assets/Tera%20Mera%20Hai%20Pyar%20Amar.mp3',
-  defaultTo: '\u200Fسکونِ قلب 💗 ',
+  defaultTo: 'Laibahhhhh 💗✨ ',
   defaultFrom: 'Sohail',
 
   cover: {
