@@ -34,8 +34,8 @@
 
   // Support paid link-generator query params: ?to=&from=&msg=&letter=&photo=
   const qs = new URLSearchParams(window.location.search);
-  const toName = cleanParam(qs.get('to'), 50) || D.defaultTo || 'Hayati 🥀🤍';
-  const fromName = cleanParam(qs.get('from'), 50) || D.defaultFrom || 'Saklin';
+  const toName = cleanParam(qs.get('to'), 50) || D.defaultTo || 'Laibahhh💗';
+  const fromName = cleanParam(qs.get('from'), 50) || D.defaultFrom || 'Sohail';
   const customMsg = cleanParam(qs.get('msg'), 240);
   const customLetter = (qs.get('letter') || '').trim().slice(0, 900);
   const customCoverPhoto = safePhotoUrl(qs.get('photo'), (D.cover && D.cover.photo) || 'assets/cover.jpg');
