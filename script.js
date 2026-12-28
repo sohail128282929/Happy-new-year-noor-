@@ -68,7 +68,7 @@
   if (coverImg) {
     coverImg.src = customCoverPhoto;
     coverImg.onerror = () => {
-      if (!coverImg.dataset.fallback) 
+      if (!coverImg.dataset.fallback) {
         coverImg.dataset.fallback = '1';
         coverImg.src = (D.cover && D.cover.photo) || 'assets/cover.jpg';
       }
