@@ -106,6 +106,6 @@ window.WISH_DATA = {
 
   finale: {
     message:
-      'Thank you for filling my 2026 with the sweetest laughs, warmest chaos, and prettiest memories. Wishing you the softest, happiest, most magical 2027.'
+      'Happy New Year, Noor! 💗✨ Thank you for being such a special part of my 2026 and making this year a little more beautiful in your own way. I hope 2027 brings us even closer, gives us countless reasons to laugh together, more silly nok-jhoks, little surprises, and memories that become our favourite stories someday 👉👈❤️. May we never run out of things to talk about, reasons to annoy each other 🤙 , or little moments that make us smile. I pray that Allah makes this year beautiful for both of us 🤍, fills it with happiness, and blesses our journey with nothing but goodness.Hoping 2027 gives us even more beautiful memories to look back on ❤️✨ .'
   }
 };
