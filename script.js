@@ -59,7 +59,7 @@
   setText('from-name', fromName);
   setText('env-to', toName);
   setText('env-from', fromName);
-  setText('letter-hi', `My dearest ${toName},`);
+  setText('letter-hi', 'My dearest \u200Fسکونِ قلب 🤍,');
   setText('letter-sign', `${fromName} ♥`);
   setText('finale-to', toName);
   setText('brand-name', D.brand || 'SaklinCodes Gifts');
@@ -68,7 +68,7 @@
   if (coverImg) {
     coverImg.src = customCoverPhoto;
     coverImg.onerror = () => {
-      if (!coverImg.dataset.fallback) {
+      if (!coverImg.dataset.fallback) 
         coverImg.dataset.fallback = '1';
         coverImg.src = (D.cover && D.cover.photo) || 'assets/cover.jpg';
       }
