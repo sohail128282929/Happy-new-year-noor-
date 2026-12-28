@@ -6,8 +6,8 @@
 window.WISH_DATA = {
   brand: 'For u noor cutie ❤️',
   music: 'assets/Tera%20Mera%20Hai%20Pyar%20Amar.mp3',
-  defaultTo: 'Laibah noor 💗',
-  defaultFrom: 'Sohail(khan ji)',
+  defaultTo: 'Laibahhhh 💗',
+  defaultFrom: 'Sohail',
 
   cover: {
     photo: 'assets/cover.jpg',
