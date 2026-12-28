@@ -98,7 +98,7 @@ window.WISH_DATA = {
       'I will always be grateful to you for all the love you have given me for making me feel special 🫠, and especially for making my special days even more beautiful ❤️. What started as a beautiful friendship slowly made you my favourite person 💖 a bond that is difficult to put into words. From our silly little arguments and endless nok-jhoks to getting upset with each other and somehow finding our way back again 👉👈 every little part of this journey holds a special place in my heart.',
       'And before we step into 2027, I just want to make a little dua for you. May Allah always keep you happy ✨  protect your beautiful heart 💖 bless you with the best of health, endless peace, and a future brighter than you imagine. May every sincere dua of yours be accepted...may your naseeb be filled with khair and barakah, and may Allah grant you everything your heart quietly wishes for. I hope you never have to settle for less than the happiness and love you truly deserve.❤️✨(Aameen 🤍).'
       'And one more little wish from my heart... I hope we continue this beautiful journey together 🫶 , keep finding our way back to each other no matter how many silly arguments come along, and create countless more memories that we will cherish for years to come ❤️. ',
-      ' Thank you for being such a special part of my 2026, Noor. Some bonds are simply too precious to put into words... and I am genuinely grateful for ours ❤️✨.',
+      'Thank you for being such a special part of my 2026, Noor. Some bonds are simply too precious to put into words... and I am genuinely grateful for ours ❤️✨.',
        
     ],
     closing: 'Always yours,'
